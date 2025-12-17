@@ -1,0 +1,5 @@
+{
+  "name": "RecruitMATE - Candidate Tracker",
+  "description": "A smart recruitment dashboard to track candidates, specifically focused on WFH and Part-time roles in Admin and Customer Service. Features AI-powered candidate parsing.",
+  "requestFramePermissions": []
+}
